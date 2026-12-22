@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Bernardo V. Scanzani — assistente de câmera, fotógrafo e projetos pessoais com IA" width="100%">
+  <img src="banner.svg?v=2" alt="Bernardo V. Scanzani — assistente de câmera, fotógrafo e projetos pessoais com IA" width="100%">
 </p>
 
 <p align="center">
