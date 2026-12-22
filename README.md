@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/be.scanzani"><img src="https://img.shields.io/badge/Instagram-@be.scanzani-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://github.com/bernardovaralla"><img src="https://img.shields.io/badge/GitHub-bernardovaralla-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo-Brasil-FBB550?style=for-the-badge" alt="São Paulo, Brasil">
+  <a href="https://instagram.com/be.scanzani"><img src="https://img.shields.io/badge/Instagram-@be.scanzani-6D28D9?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B0910" alt="Instagram"></a>
+  <a href="https://github.com/bernardovaralla"><img src="https://img.shields.io/badge/GitHub-bernardovaralla-3F3F46?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0910" alt="GitHub"></a>
+  <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo-Brasil-6D28D9?style=for-the-badge&labelColor=3F3F46" alt="São Paulo, Brasil">
 </p>
 
 ## Olá, eu sou o Bernardo
